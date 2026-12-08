@@ -19,3 +19,6 @@ na pasta atual. Não apague linhas: o ID é o número da linha.
 
 - CarvalhoLima
 - Claude AI
+
+# Observações:
+- A finalidade desse projeto é apenas para treinamento e compreensão de código em linguagem C.
