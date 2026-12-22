@@ -21,7 +21,6 @@ sudo make
 ou
 
 make
-
 ```
 Obs.: O comando deve ser dentro da pasta.
 
