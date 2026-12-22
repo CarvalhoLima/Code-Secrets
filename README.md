@@ -11,12 +11,25 @@ Requisitos (Linux ou WSL): compilador C, make e OpenSSL
 As senhas são salvas cifradas (AES-256-GCM, PBKDF2) em `cofre.dat`,
 na pasta atual. Não apague linhas: o ID é o número da linha.
 
+
+## Como usar:
+Ao baixar os arquivos, deve ser usado o comando:
+
+```
+sudo make 
+
+ou
+
+make
+
+```
+Obs.: O comando deve ser dentro da pasta.
+
 ## Status
 
-- Versão alpha
+- Versão Beta
 
 ## Contribuidores
 
 - CarvalhoLima
 - Claude AI
-
