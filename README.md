@@ -17,9 +17,10 @@ Ao baixar os arquivos, deve ser usado o comando:
 
 ```
 sudo make 
-
+```
 ou
 
+```
 make
 ```
 Obs.: O comando deve ser dentro da pasta.
